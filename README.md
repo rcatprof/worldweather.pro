@@ -1,2 +1,0 @@
-# worldweather.pro
-World weather
